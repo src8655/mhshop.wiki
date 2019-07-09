@@ -5,7 +5,7 @@
 ***
 
 
-## 2. 명세서/시퀀스다이어그램
+## 2. API/명세서/시퀀스다이어그램
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 

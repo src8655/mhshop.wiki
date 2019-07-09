@@ -42,7 +42,7 @@
     ▶ 회원정보 입력항목 중 입력하지 않은 항목이 있을 경우 오류메시지와 재입력을 요청한다.
     ▶ 아이디 중복 체크를 하지 않았거나 중복된 아이디일 경우 오류메시지와 재입력을 요청한다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.PNG)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8.PNG)
 
 
 

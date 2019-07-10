@@ -1,13 +1,6 @@
-## 1. ERD(MariaDB)
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/erd_fn.PNG.)
+## 1. API/명세서/시퀀스다이어그램
 
-
-***
-
-
-## 2. API/명세서/시퀀스다이어그램
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 
     □ 유스케이스명 : 회원 컨트롤러
     □ 액터명 : 고객(회원, 비회원)
@@ -42,7 +35,7 @@
     ▶ 회원정보 입력항목 중 입력하지 않은 항목이 있을 경우 오류메시지와 재입력을 요청한다.
     ▶ 아이디 중복 체크를 하지 않았거나 중복된 아이디일 경우 오류메시지와 재입력을 요청한다.
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8.PNG.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8.PNG)
 
 
 
@@ -50,7 +43,7 @@
 
 
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC_API.PNG.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC_API.PNG)
 
     □ 유스케이스명 : 관리자 카테고리 컨트롤러
     □ 액터명 : 관리자
@@ -79,13 +72,13 @@
     ▶ 카테고리명을 입력하지 않고 등록 시 오류메시지를 보여준다.
     ▶ 카테고리 삭제 시 카테고리에 속한 상품이 존재 할 경우 오류메시지를 보여준다.
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC.PNG.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
 
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC_API.png.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC_API.png)
 
     □ 유스케이스명 : 관리자 상품 컨트롤러
     □ 액터명 : 관리자
@@ -138,7 +131,7 @@
     ▶ 상품옵션이 없을 경우 상품상태를 진열로 바꿀 수 없다.
     (상품옵션이 필요없는 상품일 경우 상품옵션을 입력할 때 세부옵션을 입력하지 않고 재고량만 입력해주면 된다.)
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC.png.)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC.png)
 
 
 ***
@@ -147,7 +140,7 @@
 
 
 
-![]()
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/4_%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC_API.PNG)
 
     □ 유스케이스명 : 관리자 회원관리 컨트롤러
     □ 액터명 : 관리자
@@ -167,7 +160,7 @@
     ▶ 관리자가 아닌 경우 오류메시지와 메인 페이지로 리다이렉트 시킨다.
 
 
-![]()
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/4_%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -176,7 +169,7 @@
 
 
 
-![]()
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/5_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC_API.PNG)
 
     □ 유스케이스명 : 관리자 주문관리 컨트롤러
     □ 액터명 : 관리자
@@ -205,7 +198,7 @@
     ▶ 관리자가 아닌 경우 오류메시지와 메인 페이지로 리다이렉트 시킨다.
 
 
-![]()
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/5_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***

@@ -1,4 +1,26 @@
-## 1. API/명세서/시퀀스다이어그램
+## 1. 진행상황
+- 녹색부분이 현재 진행상황
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/now_progress.PNG)
+
+
+***
+
+
+2. API
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC_API.PNG)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC_API.png)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/4_%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC_API.PNG)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/5_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC_API.PNG)
+
+
+
+
+
+
+***
+
+## 3. API/명세서/시퀀스다이어그램
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 

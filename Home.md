@@ -3,17 +3,7 @@
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/now_progress.PNG)
 
 
-- 컨트롤러 패키지
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_controller.PNG)
-
-- 컨트롤러 테스트 패키지
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_controllerTEST.PNG)
-
-- 서비스와 VO 패키지
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_ext.PNG)
 
 
 ***
@@ -237,3 +227,19 @@
 
 
 ***
+
+
+
+## 3. 패키지 구성
+
+- 컨트롤러 패키지
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_controller.PNG)
+
+- 컨트롤러 테스트 패키지
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_controllerTEST.PNG)
+
+- 서비스와 VO 패키지
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_ext.PNG)

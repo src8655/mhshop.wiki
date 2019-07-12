@@ -10,7 +10,7 @@
 
 ### 패키지 설명
 
-- 서비스에 사용되는 DB Table과 테스트에 사용되는 DB Table을 나누어서 사용되도록 세팅
+- 서비스에 사용되는 DB 계정과 테스트에 사용되는 DB 계정을 나누어서 사용되도록 세팅
     - (나중에는 서버 자체를 분리할 예정)
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/dirs.PNG)

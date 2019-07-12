@@ -4,9 +4,12 @@
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/now_progress.PNG)
 
-- 패키지 설명
+### 패키지 설명
 
-    ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/dirs.PNG)
+- 서비스에 사용되는 DB Table과 테스트에 사용되는 DB Table을 나누어서 사용되도록 세팅
+    - (나중에는 서버 자체를 분리할 예정)
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/dirs.PNG)
 
 
 ***
@@ -14,9 +17,29 @@
 ## 2. 테스트 방법
 
 - Controller → Service → Dao 순서로 테스트 → 구현을 반복해 가면서 개발할 계획
-- 현재 관리자 스토리에 해당하는 Controller만 테스트와 구현
+> 
+- 회원가입 스토리(MemberController)는 Controller와 Service, Dao 테스트, 구현한 상태
+- 현재 관리자 스토리는 Controller만 테스트한 상태
     - Controller를 테스트 하면서 필요한 Service 단위는 가짜 데이터를 만들어 실제로 동작하는 것처럼 구현
-    ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
+
+### DB를 연결하기 전 가짜 데이터를 입력하는 코드의 일부분
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
+
+> 
+
+### DB를 연결하여 구현까지 한 MemberController의 테스트 데이터
+
+- 테스트 전용 DB Table에 테스트용 데이터를 실제로 입력하고 테스트를 진행
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/test_db_table.PNG)
+
+
+> 
+
+### 테스트 코드를 실행한 결과화면
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/junit.PNG)
 
 
 
@@ -244,17 +267,3 @@
 ***
 
 
-
-## 3. 진행된 패키지 구성
-
-- 컨트롤러 패키지
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_controller.PNG)
-
-- 컨트롤러 테스트 패키지
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_controllerTEST.PNG)
-
-- 서비스와 VO 패키지
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_ext.PNG)

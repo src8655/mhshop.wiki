@@ -1,7 +1,22 @@
 ## 1. 진행상황
-- 녹색부분이 현재 진행상황
+
+- 색칠한 부분이 진행된 부분
+
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/now_progress.PNG)
 
+- 패키지 설명
+
+    ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/dirs.PNG)
+
+
+***
+
+## 2. 테스트 방법
+
+- Controller → Service → Dao 순서로 테스트 → 구현을 반복해 가면서 개발할 계획
+- 현재 관리자 스토리에 해당하는 Controller만 테스트와 구현
+    - Controller를 테스트 하면서 필요한 Service 단위는 가짜 데이터를 만들어 실제로 동작하는 것처럼 구현
+    ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
 
 
 
@@ -9,7 +24,7 @@
 ***
 
 
-2. API
+3. API
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC_API.PNG)
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC_API.png)
@@ -23,7 +38,7 @@
 
 ***
 
-## 3. API/명세서/시퀀스다이어그램
+## 4. API/명세서/시퀀스다이어그램
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 

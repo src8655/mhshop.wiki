@@ -43,11 +43,26 @@
 
 
 
+***
+
+
+## 3. 암호화와 복호화
+
+- 현재 구현된 MemberController에 사용된 쿼리의 일부분
+    - AES, SHA-512 암호화를 사용
+    - AES에 사용되는 암호키는 일단 MemberDao Mybatis를 호출 할 때 전달되도록 했음
+    - insert 할 때는 개인정보는 모두 양방향 암호화, 비밀번호는 단방향 암호화
+    - select 할 때는 암호키로 복호화, 비밀번호는 그대로 사용
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/encrypt.PNG)
+
 
 ***
 
 
-3. API
+
+
+## 4. API 문서
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/2_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC_API.PNG)
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/3_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC_API.png)
@@ -61,7 +76,7 @@
 
 ***
 
-## 4. API/명세서/시퀀스다이어그램
+## 5. API/명세서/시퀀스다이어그램
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%A1%9C%EA%B7%B8%EC%9D%B8_API.PNG)
 

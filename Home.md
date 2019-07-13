@@ -32,12 +32,6 @@
 
 > 
 
-### DB를 연결하여 구현까지 한 MemberController의 테스트 데이터
-
-- 테스트 전용 DB Table에 테스트용 데이터를 실제로 입력하고 테스트를 진행
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/test_db_table.PNG)
-
 
 > 
 

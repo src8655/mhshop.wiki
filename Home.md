@@ -29,7 +29,7 @@
 
 ### 테스트 코드를 실행한 결과화면
 
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/junit.PNG)
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/junit2.PNG)
 
 
 

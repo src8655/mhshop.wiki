@@ -26,19 +26,17 @@
 - 현재 관리자 스토리는 Controller만 테스트한 상태
     - Controller를 테스트 하면서 필요한 Service 단위는 가짜 데이터를 만들어 실제로 동작하는 것처럼 구현
 
-### DB를 연결하기 전 가짜 데이터를 입력하는 코드의 일부분
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
-
-> 
-
-
-> 
 
 ### 테스트 코드를 실행한 결과화면
 
 ![](https://raw.githubusercontent.com/src8655/mhshop/master/img/junit.PNG)
 
+
+
+
+### DB를 연결하기 전 가짜 데이터를 입력하는 코드의 일부분
+
+![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
 
 
 ***

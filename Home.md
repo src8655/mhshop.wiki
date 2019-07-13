@@ -33,12 +33,6 @@
 
 
 
-
-### DB를 연결하기 전 가짜 데이터를 입력하는 코드의 일부분
-
-![](https://raw.githubusercontent.com/src8655/mhshop/master/img/mock.PNG)
-
-
 ***
 
 

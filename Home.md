@@ -161,8 +161,8 @@
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.16</td>
+        <td>50min</td>
     </tr>
     <tr>
         <td rowspan="2">13</td>

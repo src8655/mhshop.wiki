@@ -89,8 +89,6 @@
     <tr>
         <th colspan="6">여기까지 미리 구현했었던 부분</th>
     </tr>
-
-
     <tr>
         <td rowspan="2">7</td>
         <td rowspan="2">카테고리 등록 API</td>
@@ -103,10 +101,6 @@
         <td></td>
         <td></td>
     </tr>
-
-
-
-
     <tr>
         <td rowspan="2">8</td>
         <td rowspan="2">카테고리 리스트 API</td>
@@ -119,10 +113,6 @@
         <td></td>
         <td></td>
     </tr>
-
-
-
-
     <tr>
         <td rowspan="2">9</td>
         <td rowspan="2">카테고리 수정 API</td>
@@ -135,10 +125,6 @@
         <td></td>
         <td></td>
     </tr>
-
-
-
-
     <tr>
         <td rowspan="2">10</td>
         <td rowspan="2">카테고리 삭제 API</td>

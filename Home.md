@@ -20,7 +20,7 @@
         <td rowspan="2">/member/join/idcheck/{id}</td>
         <td>07.15</td>
         <td>30min</td>
-        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/1.-ID-%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8-%EA%B5%AC%ED%98%84">결과</a></td>
+        <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
         <td>07.15</td>
@@ -32,7 +32,7 @@
         <td rowspan="2">/member/join</td>
         <td>07.15</td>
         <td>30min</td>
-        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/2.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B5%AC%ED%98%84">결과</a></td>
+        <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
         <td>07.15</td>
@@ -44,7 +44,7 @@
         <td rowspan="2">/member/login</td>
         <td>07.15</td>
         <td>30min</td>
-        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/3.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84">결과</a></td>
+        <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
         <td>07.15</td>
@@ -56,7 +56,7 @@
         <td rowspan="2">/admin/member/list</td>
         <td>07.15</td>
         <td>30min</td>
-        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/4.-%ED%9A%8C%EC%9B%90%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B5%AC%ED%98%84">결과</a></td>
+        <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
         <td>07.15</td>
@@ -123,8 +123,8 @@
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.16</td>
+        <td>15min</td>
     </tr>
     <tr>
         <td rowspan="2">10</td>

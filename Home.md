@@ -150,11 +150,11 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">8</td>
-        <td rowspan="2">카테고리 리스트 API</td>
+        <td rowspan="2">12</td>
+        <td rowspan="2">카테고리 리스트 구현</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
-        <td>30m</td>
+        <td>1h</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">12</td>
+        <td rowspan="2">13</td>
         <td rowspan="2">카테고리 수정 구현</td>
         <td rowspan="2">/admin/category/{no}/{name}</td>
         <td>07.16</td>
@@ -174,7 +174,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">13</td>
+        <td rowspan="2">14</td>
         <td rowspan="2">카테고리 삭제 구현</td>
         <td rowspan="2">/admin/category/{no}</td>
         <td>07.16</td>

@@ -10,5 +10,5 @@
 |3|로그인 구현|/member/login|07.15|30m|07.15|30m|[결과](https://github.com/src8655/mhshop/wiki/3.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)||
 |4|회원 리스트 구현|/admin/member/list|07.15|30m|07.15|30m|[결과](https://github.com/src8655/mhshop/wiki/4.-%ED%9A%8C%EC%9B%90%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B5%AC%ED%98%84)||
 |5|회원 상세보기 구현|/admin/member/view/{id}|07.16|30m|07.16|20m|[결과]()||
-|6|회원 삭제 구현|/admin/member/{id}|07.16|30m|07.16|15m|[결과]()||
+|6|회원 삭제 구현|/admin/member/{id}|07.16|30m|07.16|15m|[결과]()|여기까지 미리 구현했던 것들|
 

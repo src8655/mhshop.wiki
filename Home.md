@@ -16,7 +16,7 @@
     </tr>
     <tr>
         <td rowspan="2">1</td>
-        <td rowspan="2">ID 중복확인 구현</td>
+        <td rowspan="2">ID 중복확인 API</td>
         <td rowspan="2">/member/join/idcheck/{id}</td>
         <td>07.15</td>
         <td>30min</td>
@@ -28,7 +28,7 @@
     </tr>
     <tr>
         <td rowspan="2">2</td>
-        <td rowspan="2">회원가입 구현</td>
+        <td rowspan="2">회원가입 API</td>
         <td rowspan="2">/member/join</td>
         <td>07.15</td>
         <td>30min</td>
@@ -40,7 +40,7 @@
     </tr>
     <tr>
         <td rowspan="2">3</td>
-        <td rowspan="2">로그인 구현</td>
+        <td rowspan="2">로그인 API</td>
         <td rowspan="2">/member/login</td>
         <td>07.15</td>
         <td>30min</td>
@@ -52,7 +52,7 @@
     </tr>
     <tr>
         <td rowspan="2">4</td>
-        <td rowspan="2">회원 리스트 구현</td>
+        <td rowspan="2">회원 리스트 API</td>
         <td rowspan="2">/admin/member/list</td>
         <td>07.15</td>
         <td>30min</td>
@@ -64,7 +64,7 @@
     </tr>
     <tr>
         <td rowspan="2">5</td>
-        <td rowspan="2">회원 상세보기 구현</td>
+        <td rowspan="2">회원 상세보기 API</td>
         <td rowspan="2">/admin/member/view/{id}</td>
         <td>07.16</td>
         <td>30min</td>
@@ -76,7 +76,7 @@
     </tr>
     <tr>
         <td rowspan="2">6</td>
-        <td rowspan="2">회원 삭제 구현</td>
+        <td rowspan="2">회원 삭제 API</td>
         <td rowspan="2">/admin/member/{id}</td>
         <td>07.16</td>
         <td>30min</td>
@@ -91,7 +91,7 @@
     </tr>
     <tr>
         <td rowspan="2">7</td>
-        <td rowspan="2">카테고리 등록 구현</td>
+        <td rowspan="2">카테고리 등록 API</td>
         <td rowspan="2">/admin/category</td>
         <td>07.16</td>
         <td>30min</td>
@@ -103,7 +103,7 @@
     </tr>
     <tr>
         <td rowspan="3">8</td>
-        <td rowspan="2">카테고리 리스트 구현</td>
+        <td rowspan="2">카테고리 리스트 API</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
         <td>30min</td>
@@ -116,7 +116,7 @@
     <tr><td colspan="5">테스트시 테스트DB 초기화하는 부분을 수정하면서 지연되었음</td></tr>
     <tr>
         <td rowspan="2">9</td>
-        <td rowspan="2">카테고리 수정 구현</td>
+        <td rowspan="2">카테고리 수정 API</td>
         <td rowspan="2">/admin/category/{no}/{name}</td>
         <td>07.16</td>
         <td>30min</td>
@@ -128,7 +128,7 @@
     </tr>
     <tr>
         <td rowspan="2">10</td>
-        <td rowspan="2">카테고리 삭제 구현</td>
+        <td rowspan="2">카테고리 삭제 API</td>
         <td rowspan="2">/admin/category/{no}</td>
         <td>07.16</td>
         <td>30min</td>
@@ -137,5 +137,17 @@
     <tr>
         <td>07.16</td>
         <td>20min</td>
+    </tr>
+    <tr>
+        <td rowspan="2">11</td>
+        <td rowspan="2">주문 리스트 API</td>
+        <td rowspan="2">/admin/orders/list</td>
+        <td>07.16</td>
+        <td>30min</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
     </tr>
 </table>

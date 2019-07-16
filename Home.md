@@ -87,6 +87,6 @@
         <td>15m</td>
     </tr>
     <tr>
-        <td colspan="6">여기까지 미리 구현했었던 부분</td>
+        <th colspan="6">여기까지 미리 구현했었던 부분</th>
     </tr>
 </table>

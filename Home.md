@@ -91,57 +91,6 @@
     </tr>
     <tr>
         <td rowspan="2">7</td>
-        <td rowspan="2">카테고리 등록 API</td>
-        <td rowspan="2">/admin/category</td>
-        <td>07.16</td>
-        <td>20min</td>
-        <td rowspan="2"><a href="">결과</a></td>
-    </tr>
-    <tr>
-        <td>07.16</td>
-        <td>15min</td>
-    </tr>
-    <tr>
-        <td rowspan="2">8</td>
-        <td rowspan="2">카테고리 리스트 API</td>
-        <td rowspan="2">/admin/category/list</td>
-        <td>07.16</td>
-        <td>20min</td>
-        <td rowspan="2"><a href="">결과</a></td>
-    </tr>
-    <tr>
-        <td>07.16</td>
-        <td>10min</td>
-    </tr>
-    <tr>
-        <td rowspan="2">9</td>
-        <td rowspan="2">카테고리 수정 API</td>
-        <td rowspan="2">/admin/category/{no}/{name}</td>
-        <td>07.16</td>
-        <td>20min</td>
-        <td rowspan="2"><a href="">결과</a></td>
-    </tr>
-    <tr>
-        <td>07.16</td>
-        <td>10min</td>
-    </tr>
-    <tr>
-        <td rowspan="2">10</td>
-        <td rowspan="2">카테고리 삭제 API</td>
-        <td rowspan="2">/admin/category/{no}</td>
-        <td>07.16</td>
-        <td>20min</td>
-        <td rowspan="2"><a href="">결과</a></td>
-    </tr>
-    <tr>
-        <td>07.16</td>
-        <td>10min</td>
-    </tr>
-    <tr>
-        <td colspan="6">관리자 카테고리 API는 거의 만들어 놓았기 때문에 빠르게 진행</td>
-    </tr>
-    <tr>
-        <td rowspan="2">11</td>
         <td rowspan="2">카테고리 등록 구현</td>
         <td rowspan="2">/admin/category</td>
         <td>07.16</td>
@@ -150,10 +99,10 @@
     </tr>
     <tr>
         <td>07.16</td>
-        <td>15min</td>
+        <td>30min</td>
     </tr>
     <tr>
-        <td rowspan="2">12</td>
+        <td rowspan="2">8</td>
         <td rowspan="2">카테고리 리스트 구현</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
@@ -162,10 +111,10 @@
     </tr>
     <tr>
         <td>07.16</td>
-        <td>50min</td>
+        <td>1h</td>
     </tr>
     <tr>
-        <td rowspan="2">13</td>
+        <td rowspan="2">9</td>
         <td rowspan="2">카테고리 수정 구현</td>
         <td rowspan="2">/admin/category/{no}/{name}</td>
         <td>07.16</td>
@@ -177,7 +126,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">14</td>
+        <td rowspan="2">10</td>
         <td rowspan="2">카테고리 삭제 구현</td>
         <td rowspan="2">/admin/category/{no}</td>
         <td>07.16</td>

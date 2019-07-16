@@ -139,7 +139,7 @@
         <td>20min</td>
     </tr>
     <tr>
-        <td rowspan="2">11</td>
+        <td rowspan="3">11</td>
         <td rowspan="2">주문 리스트 API</td>
         <td rowspan="2">/admin/orders/list</td>
         <td>07.16</td>
@@ -147,9 +147,10 @@
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.16</td>
+        <td>40min</td>
     </tr>
+    <tr><td colspan="5">암호화</td></tr>
     <tr>
         <td rowspan="2">12</td>
         <td rowspan="2">주문 상세보기 API</td>

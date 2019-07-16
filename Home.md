@@ -102,7 +102,7 @@
         <td>30min</td>
     </tr>
     <tr>
-        <td rowspan="3">8</td>
+        <td rowspan="2">8</td>
         <td rowspan="2">카테고리 리스트 API</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
@@ -113,7 +113,6 @@
         <td>07.16</td>
         <td>1h</td>
     </tr>
-    <tr><td colspan="5">테스트시 테스트DB 초기화하는 부분을 수정하면서 지연되었음</td></tr>
     <tr>
         <td rowspan="2">9</td>
         <td rowspan="2">카테고리 수정 API</td>
@@ -152,7 +151,7 @@
     </tr>
     <tr><td colspan="5">암호화</td></tr>
     <tr>
-        <td rowspan="3">12</td>
+        <td rowspan="2">12</td>
         <td rowspan="2">주문 상세보기 API</td>
         <td rowspan="2">/admin/orders/view/{ordersNo}</td>
         <td>07.16</td>
@@ -163,7 +162,6 @@
         <td>07.16</td>
         <td>1h 30min</td>
     </tr>
-    <tr><td colspan="5">DB에서 불러오는 테이블이 너무 많았음</td></tr>
     <tr>
         <td rowspan="2">13</td>
         <td rowspan="2">결제확인 상태변경 API</td>

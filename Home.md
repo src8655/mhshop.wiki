@@ -150,4 +150,40 @@
         <td></td>
         <td></td>
     </tr>
+    <tr>
+        <td rowspan="2">12</td>
+        <td rowspan="2">주문 상세보기 API</td>
+        <td rowspan="2">/admin/orders/view/{ordersNo}</td>
+        <td>07.16</td>
+        <td>1h</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">13</td>
+        <td rowspan="2">결제확인 상태변경 API</td>
+        <td rowspan="2">/admin/orders/paycheck/{ordersNo}</td>
+        <td>07.16</td>
+        <td>40min</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">14</td>
+        <td rowspan="2">운송장번호 등록 API</td>
+        <td rowspan="2">/admin/orders/tnumcheck/{ordersNo}</td>
+        <td>07.16</td>
+        <td>30min</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
 </table>

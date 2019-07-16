@@ -9,4 +9,6 @@
 |2|회원가입|/member/join|07.15|30m|07.15|30m|[결과](https://github.com/src8655/mhshop/wiki/2.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|
 |3|로그인|/member/login|07.15|30m|07.15|30m|[결과](https://github.com/src8655/mhshop/wiki/3.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
 |4|회원 리스트|/admin/member/list|07.15|1h|07.15|1h|[결과](https://github.com/src8655/mhshop/wiki/4.-%ED%9A%8C%EC%9B%90%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
+|5|회원 상세보기|/admin/member/view/{id}|07.16|1h|||[결과]()|
+|6|회원 삭제|/admin/member/{id}|07.16|1h|||[결과]()|
 

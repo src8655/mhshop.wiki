@@ -224,8 +224,8 @@
     </tr>
     <tr>
         <td rowspan="2">18</td>
-        <td rowspan="2">상품수정 페이지 API</td>
-        <td rowspan="2">/admin/item/edit/{no}</td>
+        <td rowspan="2">상품 상세 API</td>
+        <td rowspan="2">/admin/item/view/{no}</td>
         <td>07.17</td>
         <td></td>
         <td rowspan="2"></td>

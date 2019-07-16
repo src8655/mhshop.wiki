@@ -113,7 +113,7 @@
         <td>07.16</td>
         <td>1h</td>
     </tr>
-    <tr><td colspan="2">테스트시 테스트DB 초기화하는 부분을 수정하면서 지연되었음</td></tr>
+    <tr><td colspan="6">테스트시 테스트DB 초기화하는 부분을 수정하면서 지연되었음</td></tr>
     <tr>
         <td rowspan="2">9</td>
         <td rowspan="2">카테고리 수정 구현</td>

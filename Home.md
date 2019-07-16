@@ -134,8 +134,11 @@
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.16</td>
+        <td>10min</td>
+    </tr>
+    <tr>
+        <td colspan="6">관리자 카테고리 API는 거의 만들어 놓았기 때문에 빠르게 진행</td>
     </tr>
     <tr>
         <td rowspan="2">11</td>

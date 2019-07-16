@@ -145,7 +145,7 @@
         <td rowspan="2">카테고리 등록 구현</td>
         <td rowspan="2">/admin/category</td>
         <td>07.16</td>
-        <td>1h</td>
+        <td>30min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -157,7 +157,7 @@
         <td rowspan="2">카테고리 리스트 구현</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
-        <td>1h</td>
+        <td>30min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -169,7 +169,7 @@
         <td rowspan="2">카테고리 수정 구현</td>
         <td rowspan="2">/admin/category/{no}/{name}</td>
         <td>07.16</td>
-        <td>1h</td>
+        <td>30min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -181,7 +181,7 @@
         <td rowspan="2">카테고리 삭제 구현</td>
         <td rowspan="2">/admin/category/{no}</td>
         <td>07.16</td>
-        <td>1h</td>
+        <td>30min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>

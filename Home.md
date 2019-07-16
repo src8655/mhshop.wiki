@@ -137,10 +137,6 @@
         <td></td>
         <td></td>
     </tr>
-
-
-
-
     <tr>
         <td rowspan="2">11</td>
         <td rowspan="2">카테고리 등록 구현</td>

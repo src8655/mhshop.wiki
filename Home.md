@@ -94,7 +94,7 @@
         <td rowspan="2">카테고리 등록 API</td>
         <td rowspan="2">/admin/category</td>
         <td>07.16</td>
-        <td>30min</td>
+        <td>20min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -106,7 +106,7 @@
         <td rowspan="2">카테고리 리스트 API</td>
         <td rowspan="2">/admin/category/list</td>
         <td>07.16</td>
-        <td>30min</td>
+        <td>20min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -118,7 +118,7 @@
         <td rowspan="2">카테고리 수정 API</td>
         <td rowspan="2">/admin/category/{no}/{name}</td>
         <td>07.16</td>
-        <td>30min</td>
+        <td>20min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
@@ -130,7 +130,7 @@
         <td rowspan="2">카테고리 삭제 API</td>
         <td rowspan="2">/admin/category/{no}</td>
         <td>07.16</td>
-        <td>30min</td>
+        <td>20min</td>
         <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>

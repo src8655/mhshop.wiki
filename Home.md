@@ -191,7 +191,7 @@
         <td rowspan="2">회원수정 페이지 API</td>
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -203,7 +203,7 @@
         <td rowspan="2">회원수정 API</td>
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

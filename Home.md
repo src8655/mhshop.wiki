@@ -188,11 +188,11 @@
     </tr>
     <tr>
         <td rowspan="2">15</td>
-        <td rowspan="2">회원수정 페이지 API</td>
+        <td rowspan="2">회원수정 상세 API</td>
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
         <td>30min</td>
-        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/15.-%ED%9A%8C%EC%9B%90%EC%88%98%EC%A0%95-API">결과</a></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/15.-%ED%9A%8C%EC%9B%90%EC%88%98%EC%A0%95-%EC%83%81%EC%84%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.17</td>
@@ -204,7 +204,7 @@
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
         <td>30min</td>
-        <td rowspan="2"><a href="">결과</a></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/16.-%ED%9A%8C%EC%9B%90%EC%88%98%EC%A0%95-API">결과</a></td>
     </tr>
     <tr>
         <td>07.17</td>

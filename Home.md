@@ -215,7 +215,7 @@
         <td rowspan="2">관리자 상품리스트 API</td>
         <td rowspan="2">/admin/item/list</td>
         <td>07.17</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -227,7 +227,7 @@
         <td rowspan="2">상품등록 API</td>
         <td rowspan="2">/admin/item/write</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -239,7 +239,7 @@
         <td rowspan="2">상품삭제 API</td>
         <td rowspan="2">/admin/item/{no}</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -251,7 +251,7 @@
         <td rowspan="2">상품 상세 API</td>
         <td rowspan="2">/admin/item/view/{no}</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

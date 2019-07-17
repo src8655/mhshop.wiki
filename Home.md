@@ -192,7 +192,7 @@
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
         <td>30min</td>
-        <td rowspan="2"><a href="">결과</a></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/15.-%ED%9A%8C%EC%9B%90%EC%88%98%EC%A0%95-API">결과</a></td>
     </tr>
     <tr>
         <td>07.17</td>

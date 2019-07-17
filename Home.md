@@ -188,6 +188,30 @@
     </tr>
     <tr>
         <td rowspan="2">15</td>
+        <td rowspan="2">회원수정 페이지 API</td>
+        <td rowspan="2">/member/loginupdate</td>
+        <td>07.17</td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">16</td>
+        <td rowspan="2">회원수정 API</td>
+        <td rowspan="2">/member/loginupdate</td>
+        <td>07.17</td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">17</td>
         <td rowspan="2">관리자 상품리스트 API</td>
         <td rowspan="2">/admin/item/list</td>
         <td>07.17</td>
@@ -199,7 +223,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">16</td>
+        <td rowspan="2">18</td>
         <td rowspan="2">상품등록 API</td>
         <td rowspan="2">/admin/item/write</td>
         <td>07.17</td>
@@ -211,7 +235,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">17</td>
+        <td rowspan="2">19</td>
         <td rowspan="2">상품삭제 API</td>
         <td rowspan="2">/admin/item/{no}</td>
         <td>07.17</td>
@@ -223,7 +247,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">18</td>
+        <td rowspan="2">20</td>
         <td rowspan="2">상품 상세 API</td>
         <td rowspan="2">/admin/item/view/{no}</td>
         <td>07.17</td>
@@ -235,7 +259,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">19</td>
+        <td rowspan="2">21</td>
         <td rowspan="2">상품수정 API</td>
         <td rowspan="2">/admin/item/edit</td>
         <td>07.17</td>
@@ -247,7 +271,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">20</td>
+        <td rowspan="2">22</td>
         <td rowspan="2">상품 진열여부 설정 API</td>
         <td rowspan="2">/admin/item/edit/display/{no}</td>
         <td>07.17</td>
@@ -259,7 +283,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">21</td>
+        <td rowspan="2">23</td>
         <td rowspan="2">상품이미지 저장 API</td>
         <td rowspan="2">/admin/item/itemimg</td>
         <td>07.18</td>
@@ -271,7 +295,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">22</td>
+        <td rowspan="2">24</td>
         <td rowspan="2">상품이미지 삭제 API</td>
         <td rowspan="2">/admin/item/itemimg/{no}</td>
         <td>07.18</td>
@@ -283,7 +307,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">23</td>
+        <td rowspan="2">25</td>
         <td rowspan="2">상세옵션 추가 API</td>
         <td rowspan="2">/admin/item/optiondetail</td>
         <td>07.18</td>
@@ -295,7 +319,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">24</td>
+        <td rowspan="2">26</td>
         <td rowspan="2">상세옵션 삭제 API</td>
         <td rowspan="2">/admin/item/optiondetail{no}</td>
         <td>07.18</td>
@@ -307,7 +331,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">25</td>
+        <td rowspan="2">27</td>
         <td rowspan="2">옵션추가 API</td>
         <td rowspan="2">/admin/item/option</td>
         <td>07.18</td>
@@ -319,7 +343,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">26</td>
+        <td rowspan="2">28</td>
         <td rowspan="2">옵션삭제 API</td>
         <td rowspan="2">/admin/item/option/{no}</td>
         <td>07.18</td>

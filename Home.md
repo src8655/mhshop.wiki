@@ -192,11 +192,11 @@
         <td rowspan="2">/member/loginupdate</td>
         <td>07.17</td>
         <td>30min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="">결과</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.17</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">16</td>

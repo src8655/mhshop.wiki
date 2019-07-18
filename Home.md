@@ -240,7 +240,7 @@
         <td rowspan="2">/admin/item/{no}</td>
         <td>07.17</td>
         <td>30min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2">1h</td>
     </tr>
     <tr>
         <td></td>

@@ -346,7 +346,7 @@
     <tr>
         <td rowspan="2">28</td>
         <td rowspan="2">상품이미지 저장 API</td>
-        <td rowspan="2">/admin/item/itemimg</td>
+        <td rowspan="2">/admin/item/img</td>
         <td>07.18</td>
         <td></td>
         <td rowspan="2"></td>
@@ -358,7 +358,7 @@
     <tr>
         <td rowspan="2">26</td>
         <td rowspan="2">상품이미지 삭제 API</td>
-        <td rowspan="2">/admin/item/itemimg/{no}</td>
+        <td rowspan="2">/admin/item/img/{no}</td>
         <td>07.18</td>
         <td></td>
         <td rowspan="2"></td>

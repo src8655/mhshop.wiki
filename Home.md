@@ -273,7 +273,7 @@
     </tr>
     <tr>
         <td rowspan="2">22</td>
-        <td rowspan="2">상품 옵션상세 리스트 API</td>
+        <td rowspan="2">상품 상세옵션 리스트 API</td>
         <td rowspan="2">/admin/item/optiondetail/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>

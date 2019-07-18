@@ -408,7 +408,7 @@
         <td rowspan="2">옵션삭제 API</td>
         <td rowspan="2">/admin/item/option/{no}</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

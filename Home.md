@@ -349,7 +349,7 @@
         <td rowspan="2">/admin/item/img</td>
         <td>07.18</td>
         <td>30min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/28.-%EC%83%81%ED%92%88%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%80%EC%9E%A5-API">결과</a></td>
     </tr>
     <tr>
         <td>07.18</td>

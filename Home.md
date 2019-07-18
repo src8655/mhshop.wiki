@@ -225,7 +225,7 @@
     <tr>
         <td rowspan="2">18</td>
         <td rowspan="2">상품등록 API</td>
-        <td rowspan="2">/admin/item/write</td>
+        <td rowspan="2">/admin/item</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/18.-%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D-API">결과</a></td>

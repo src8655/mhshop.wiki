@@ -235,7 +235,7 @@
         <td>30min</td>
     </tr>
     <tr>
-        <td rowspan="2">19</td>
+        <td rowspan="3">19</td>
         <td rowspan="2">상품삭제 API</td>
         <td rowspan="2">/admin/item/{no}</td>
         <td>07.17</td>
@@ -246,6 +246,7 @@
         <td>07.18</td>
         <td>1h</td>
     </tr>
+    <tr><td colspan="5">상품 외부키 의존성 때문에 삭제 문제가 발생되어서 지연되었음</td></tr>
     <tr>
         <td rowspan="2">20</td>
         <td rowspan="2">상품 상세 API</td>

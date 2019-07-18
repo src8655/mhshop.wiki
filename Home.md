@@ -388,8 +388,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>30min</td>
     </tr>
     <tr>
         <td rowspan="2">32</td>

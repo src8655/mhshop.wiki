@@ -310,7 +310,7 @@
     <tr>
         <td rowspan="2">25</td>
         <td rowspan="2">상품 진열여부 설정 API</td>
-        <td rowspan="2">/admin/item/edit/display/{no}</td>
+        <td rowspan="2">/admin/item/display/{no}</td>
         <td>07.17</td>
         <td>20min</td>
         <td rowspan="2"></td>

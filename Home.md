@@ -316,8 +316,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">26</td>
@@ -348,7 +348,7 @@
         <td rowspan="2">상품이미지 저장 API</td>
         <td rowspan="2">/admin/item/img</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -360,7 +360,7 @@
         <td rowspan="2">상품이미지 삭제 API</td>
         <td rowspan="2">/admin/item/img/{no}</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -372,7 +372,7 @@
         <td rowspan="2">상세옵션 추가 API</td>
         <td rowspan="2">/admin/item/optiondetail</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -384,7 +384,7 @@
         <td rowspan="2">상세옵션 삭제 API</td>
         <td rowspan="2">/admin/item/optiondetail{no}</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -396,7 +396,7 @@
         <td rowspan="2">옵션추가 API</td>
         <td rowspan="2">/admin/item/option</td>
         <td>07.18</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

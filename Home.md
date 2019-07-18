@@ -256,8 +256,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">21</td>
@@ -268,8 +268,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">22</td>
@@ -280,8 +280,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">23</td>
@@ -292,15 +292,15 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.18</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">24</td>
         <td rowspan="2">상품수정 API</td>
         <td rowspan="2">/admin/item/{no}</td>
         <td>07.17</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -312,7 +312,7 @@
         <td rowspan="2">상품 진열여부 설정 API</td>
         <td rowspan="2">/admin/item/edit/display/{no}</td>
         <td>07.17</td>
-        <td></td>
+        <td>20min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

@@ -285,6 +285,30 @@
     </tr>
     <tr>
         <td rowspan="2">23</td>
+        <td rowspan="2">비회원 상세 API</td>
+        <td rowspan="2">/admin/orders/guest/{ordersNo}</td>
+        <td>07.18</td>
+        <td>30min</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td>07.18</td>
+        <td>20min</td>
+    </tr>
+    <tr>
+        <td rowspan="2">24</td>
+        <td rowspan="2">주문상품리스트 API</td>
+        <td rowspan="2">/admin/orders/item/{ordersNo}</td>
+        <td>07.18</td>
+        <td>30min</td>
+        <td rowspan="2"><a href="">결과</a></td>
+    </tr>
+    <tr>
+        <td>07.18</td>
+        <td>20min</td>
+    </tr>
+    <tr>
+        <td rowspan="2">25</td>
         <td rowspan="2">상품이미지 저장 API</td>
         <td rowspan="2">/admin/item/itemimg</td>
         <td>07.18</td>
@@ -296,7 +320,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">24</td>
+        <td rowspan="2">26</td>
         <td rowspan="2">상품이미지 삭제 API</td>
         <td rowspan="2">/admin/item/itemimg/{no}</td>
         <td>07.18</td>
@@ -308,7 +332,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">25</td>
+        <td rowspan="2">27</td>
         <td rowspan="2">상세옵션 추가 API</td>
         <td rowspan="2">/admin/item/optiondetail</td>
         <td>07.18</td>
@@ -320,7 +344,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">26</td>
+        <td rowspan="2">28</td>
         <td rowspan="2">상세옵션 삭제 API</td>
         <td rowspan="2">/admin/item/optiondetail{no}</td>
         <td>07.18</td>
@@ -332,7 +356,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">27</td>
+        <td rowspan="2">29</td>
         <td rowspan="2">옵션추가 API</td>
         <td rowspan="2">/admin/item/option</td>
         <td>07.18</td>
@@ -344,7 +368,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="2">28</td>
+        <td rowspan="2">30</td>
         <td rowspan="2">옵션삭제 API</td>
         <td rowspan="2">/admin/item/option/{no}</td>
         <td>07.18</td>

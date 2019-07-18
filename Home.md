@@ -262,7 +262,7 @@
     <tr>
         <td rowspan="2">21</td>
         <td rowspan="2">상품이미지 리스트 API</td>
-        <td rowspan="2">/admin/item/img/{no}</td>
+        <td rowspan="2">/admin/item/img/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"></td>
@@ -274,7 +274,7 @@
     <tr>
         <td rowspan="2">22</td>
         <td rowspan="2">상품 옵션상세 리스트 API</td>
-        <td rowspan="2">/admin/item/optiondetail/{no}</td>
+        <td rowspan="2">/admin/item/optiondetail/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"></td>
@@ -286,7 +286,7 @@
     <tr>
         <td rowspan="2">23</td>
         <td rowspan="2">상품 옵션 리스트 API</td>
-        <td rowspan="2">/admin/item/option/{no}</td>
+        <td rowspan="2">/admin/item/option/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"></td>

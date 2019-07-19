@@ -415,4 +415,208 @@
         <td>07.18</td>
         <td>20min</td>
     </tr>
+    <tr>
+        <td rowspan="2">34</td>
+        <td rowspan="2">사용자 상품리스트 API</td>
+        <td rowspan="2">/item/list</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">35</td>
+        <td rowspan="2">옵션상세 API</td>
+        <td rowspan="2">/item/option/{no}</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">36</td>
+        <td rowspan="2">비회원 주문 API</td>
+        <td rowspan="2">/orders/guest</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">37</td>
+        <td rowspan="2">회원 주문 API</td>
+        <td rowspan="2">/orders/member</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">38</td>
+        <td rowspan="2">비회원 주문상세 API</td>
+        <td rowspan="2">/orders/guest/view</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">39</td>
+        <td rowspan="2">회원 주문 리스트 API</td>
+        <td rowspan="2">/orders/member/list</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">40</td>
+        <td rowspan="2">회원 주문상세 API</td>
+        <td rowspan="2">/orders/member/list/{ordersNo}</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">41</td>
+        <td rowspan="2">비회원 주문취소 API</td>
+        <td rowspan="2">/orders/guest/cancel/{ordersNo}</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">42</td>
+        <td rowspan="2">회원 주문취소 API</td>
+        <td rowspan="2">/orders/member/cancel/{ordersNo}</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">43</td>
+        <td rowspan="2">비회원 장바구니 리스트 API</td>
+        <td rowspan="2">/basket/guest</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">44</td>
+        <td rowspan="2">비회원 장바구니 추가 API</td>
+        <td rowspan="2">/basket/guest</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">45</td>
+        <td rowspan="2">비회원 장바구니 삭제 API</td>
+        <td rowspan="2">/basket/guest</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">46</td>
+        <td rowspan="2">비회원 장바구니 수정 API</td>
+        <td rowspan="2">/basket/guest</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">47</td>
+        <td rowspan="2">회원 장바구니 리스트 API</td>
+        <td rowspan="2">/basket/member</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">48</td>
+        <td rowspan="2">회원 장바구니 추가 API</td>
+        <td rowspan="2">/basket/member</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">49</td>
+        <td rowspan="2">회원 장바구니 삭제 API</td>
+        <td rowspan="2">/basket/member</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">50</td>
+        <td rowspan="2">회원 장바구니 수정 API</td>
+        <td rowspan="2">/basket/member</td>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
 </table>

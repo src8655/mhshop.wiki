@@ -104,7 +104,7 @@
     <tr>
         <td rowspan="2">8</td>
         <td rowspan="2">카테고리 리스트 API</td>
-        <td rowspan="2">/admin/category/list</td>
+        <td rowspan="2">/category/list</td>
         <td>07.16</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/08.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>
@@ -250,7 +250,7 @@
     <tr>
         <td rowspan="2">20</td>
         <td rowspan="2">상품 상세 API</td>
-        <td rowspan="2">/admin/item/{no}</td>
+        <td rowspan="2">/item/{no}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/20.-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-API">결과</a></td>
@@ -262,7 +262,7 @@
     <tr>
         <td rowspan="2">21</td>
         <td rowspan="2">상품이미지 리스트 API</td>
-        <td rowspan="2">/admin/item/img/{itemNo}</td>
+        <td rowspan="2">/item/img/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/21.-%EC%83%81%ED%92%88%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>
@@ -286,7 +286,7 @@
     <tr>
         <td rowspan="2">23</td>
         <td rowspan="2">상품 옵션 리스트 API</td>
-        <td rowspan="2">/admin/item/option/{itemNo}</td>
+        <td rowspan="2">/item/option/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/23.-%EC%83%81%ED%92%88-%EC%98%B5%EC%85%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>

@@ -246,7 +246,7 @@
         <td>07.18</td>
         <td>2h</td>
     </tr>
-    <tr><td colspan="5">상품 외부키 의존성 때문에 삭제 문제가 발생되어서 지연되었음</td></tr>
+    <tr><td colspan="5">상품 외부키 의존성 때문에 삭제가 안되는 문제가 발생되어서 지연되었음<br />=> CASCADE로 해결</td></tr>
     <tr>
         <td rowspan="2">20</td>
         <td rowspan="2">상품 상세 API</td>

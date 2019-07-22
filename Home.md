@@ -420,7 +420,7 @@
         <td rowspan="2">사용자 상품리스트 API</td>
         <td rowspan="2">/item/list</td>
         <td>07.22</td>
-        <td></td>
+        <td>20min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -432,7 +432,7 @@
         <td rowspan="2">옵션상세 API</td>
         <td rowspan="2">/item/option/{no}</td>
         <td>07.22</td>
-        <td></td>
+        <td>20min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -444,7 +444,7 @@
         <td rowspan="2">비회원 주문 API</td>
         <td rowspan="2">/orders/guest</td>
         <td>07.22</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -456,7 +456,7 @@
         <td rowspan="2">회원 주문 API</td>
         <td rowspan="2">/orders/member</td>
         <td>07.22</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

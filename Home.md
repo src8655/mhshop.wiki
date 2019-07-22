@@ -286,7 +286,7 @@
     <tr>
         <td rowspan="2">23</td>
         <td rowspan="2">상품 옵션 리스트 API</td>
-        <td rowspan="2">/item/option/{itemNo}</td>
+        <td rowspan="2">/item/option/list/{itemNo}</td>
         <td>07.17</td>
         <td>30min</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/23.-%EC%83%81%ED%92%88-%EC%98%B5%EC%85%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>

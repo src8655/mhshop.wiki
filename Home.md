@@ -448,11 +448,11 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.22</td>
+        <td>2h 30min</td>
     </tr>
     <tr>
-        <td rowspan="2">37</td>
+        <td rowspan="3">37</td>
         <td rowspan="2">비회원 주문 완료 API</td>
         <td rowspan="2">/orders/guest/post</td>
         <td>07.22</td>
@@ -460,10 +460,10 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.22</td>
+        <td>2h</td>
     </tr>
-    <tr><td colspan="5"></tr>
+    <tr><td colspan="5">주문하는 도중에 재고는 어떻게 관리할 것인가에 대한 문제를 해결하는데 시간이 많이 지연되었음</td></tr>
     <tr>
         <td rowspan="2">38</td>
         <td rowspan="2">회원 주문 API</td>

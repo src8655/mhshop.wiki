@@ -421,7 +421,7 @@
         <td rowspan="2">/item/list</td>
         <td>07.22</td>
         <td>20min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/34.-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%83%81%ED%92%88%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.22</td>
@@ -433,7 +433,7 @@
         <td rowspan="2">/item/option/{no}</td>
         <td>07.22</td>
         <td>20min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/35.-%EC%98%B5%EC%85%98%EC%83%81%EC%84%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.22</td>
@@ -445,7 +445,7 @@
         <td rowspan="2">/orders/guest</td>
         <td>07.22</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/36.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.22</td>
@@ -457,7 +457,7 @@
         <td rowspan="2">/orders/guest/post</td>
         <td>07.22</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/37.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8-%EC%99%84%EB%A3%8C-API">결과</a></td>
     </tr>
     <tr>
         <td>07.22</td>

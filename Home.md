@@ -424,8 +424,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.22</td>
+        <td>10min</td>
     </tr>
     <tr>
         <td rowspan="2">35</td>
@@ -436,8 +436,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.22</td>
+        <td>20min</td>
     </tr>
     <tr>
         <td rowspan="2">36</td>

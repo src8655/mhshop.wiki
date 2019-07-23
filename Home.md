@@ -493,7 +493,7 @@
         <td rowspan="2">비회원 주문상세 API</td>
         <td rowspan="2">/orders/guest/view</td>
         <td>07.23</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -505,7 +505,7 @@
         <td rowspan="2">회원 주문 리스트 API</td>
         <td rowspan="2">/orders/member/list</td>
         <td>07.23</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -517,7 +517,7 @@
         <td rowspan="2">회원 주문상세 API</td>
         <td rowspan="2">/orders/member/list/{ordersNo}</td>
         <td>07.23</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -529,7 +529,7 @@
         <td rowspan="2">비회원 주문취소 API</td>
         <td rowspan="2">/orders/guest/cancel/{ordersNo}</td>
         <td>07.23</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -541,7 +541,7 @@
         <td rowspan="2">회원 주문취소 API</td>
         <td rowspan="2">/orders/member/cancel/{ordersNo}</td>
         <td>07.23</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

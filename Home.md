@@ -454,7 +454,7 @@
     <tr>
         <td rowspan="3">37</td>
         <td rowspan="2">비회원 주문 완료 API</td>
-        <td rowspan="2">/orders/guest/post</td>
+        <td rowspan="2">/orders/guest</td>
         <td>07.22</td>
         <td>1h</td>
         <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/37.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8-%EC%99%84%EB%A3%8C-API">결과</a></td>
@@ -473,20 +473,20 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.23</td>
+        <td>30min</td>
     </tr>
     <tr>
         <td rowspan="2">39</td>
         <td rowspan="2">회원 주문 완료 API</td>
-        <td rowspan="2">/orders/member/post</td>
+        <td rowspan="2">/orders/member</td>
         <td>07.22</td>
         <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.23</td>
+        <td>40min</td>
     </tr>
     <tr>
         <td rowspan="2">40</td>

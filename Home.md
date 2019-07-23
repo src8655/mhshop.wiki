@@ -533,8 +533,8 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.23</td>
+        <td>50min</td>
     </tr>
     <tr>
         <td rowspan="2">44</td>

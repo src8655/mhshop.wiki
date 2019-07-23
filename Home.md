@@ -470,7 +470,7 @@
         <td rowspan="2">/orders/member</td>
         <td>07.22</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/38.-%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.23</td>
@@ -482,7 +482,7 @@
         <td rowspan="2">/orders/member</td>
         <td>07.22</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/39.-%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8-%EC%99%84%EB%A3%8C-API">결과</a></td>
     </tr>
     <tr>
         <td>07.23</td>

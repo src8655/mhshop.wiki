@@ -530,7 +530,7 @@
         <td rowspan="2">/orders/guest/cancel/{ordersNo}</td>
         <td>07.23</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/43.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8%EC%B7%A8%EC%86%8C-API">결과</a></td>
     </tr>
     <tr>
         <td>07.23</td>
@@ -542,7 +542,7 @@
         <td rowspan="2">/orders/member/cancel/{ordersNo}</td>
         <td>07.23</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/44.-%ED%9A%8C%EC%9B%90-%EC%A3%BC%EB%AC%B8%EC%B7%A8%EC%86%8C-API">결과</a></td>
     </tr>
     <tr>
         <td>07.23</td>

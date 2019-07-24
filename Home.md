@@ -642,6 +642,6 @@
     </tr>
     <tr>
         <td>07.24</td>
-        <td>10</td>
+        <td>10min</td>
     </tr>
 </table>

@@ -554,7 +554,7 @@
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/45.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-API">결과</a></td>
     </tr>
     <tr>
         <td>07.24</td>
@@ -566,7 +566,7 @@
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
         <td>1h</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/46.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%B6%94%EA%B0%80-API">결과</a></td>
     </tr>
     <tr>
         <td>07.24</td>
@@ -578,7 +578,7 @@
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
         <td>30min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/47.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%82%AD%EC%A0%9C-API">결과</a></td>
     </tr>
     <tr>
         <td>07.24</td>
@@ -590,7 +590,7 @@
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
         <td>30min</td>
-        <td rowspan="2"></td>
+        <td rowspan="2"><a href="https://github.com/src8655/mhshop/wiki/48.-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%88%98%EC%A0%95-API">결과</a></td>
     </tr>
     <tr>
         <td>07.24</td>

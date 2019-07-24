@@ -641,7 +641,7 @@
         <td rowspan="2"></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>07.24</td>
+        <td>10</td>
     </tr>
 </table>

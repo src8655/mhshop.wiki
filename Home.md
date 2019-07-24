@@ -553,7 +553,7 @@
         <td rowspan="2">비회원 장바구니 리스트 API</td>
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -565,7 +565,7 @@
         <td rowspan="2">비회원 장바구니 추가 API</td>
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
-        <td></td>
+        <td>1h</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -577,7 +577,7 @@
         <td rowspan="2">비회원 장바구니 삭제 API</td>
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -589,7 +589,7 @@
         <td rowspan="2">비회원 장바구니 수정 API</td>
         <td rowspan="2">/basket/guest</td>
         <td>07.24</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -601,7 +601,7 @@
         <td rowspan="2">회원 장바구니 리스트 API</td>
         <td rowspan="2">/basket/member</td>
         <td>07.25</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -613,7 +613,7 @@
         <td rowspan="2">회원 장바구니 추가 API</td>
         <td rowspan="2">/basket/member</td>
         <td>07.25</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -625,7 +625,7 @@
         <td rowspan="2">회원 장바구니 삭제 API</td>
         <td rowspan="2">/basket/member</td>
         <td>07.25</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>
@@ -637,7 +637,7 @@
         <td rowspan="2">회원 장바구니 수정 API</td>
         <td rowspan="2">/basket/member</td>
         <td>07.25</td>
-        <td></td>
+        <td>30min</td>
         <td rowspan="2"></td>
     </tr>
     <tr>

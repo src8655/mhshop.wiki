@@ -5,3 +5,4 @@
 ### &nbsp;&nbsp;&nbsp;3) 고민했던것들
 ### &nbsp;&nbsp;&nbsp;4) 주요 API 코드 설명
 ### &nbsp;&nbsp;&nbsp;5) ERD와 API목록
+# [2. 1차 동영상]()
